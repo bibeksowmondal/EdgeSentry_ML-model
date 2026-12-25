@@ -1,0 +1,65 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging, tests, and tooling
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local datasets and honeypot logs
+ml/data/*
+!ml/data/.gitkeep
+*.jsonl
+cowrie.json
+cowrie.jsonl
+simulated_attack.json
+
+# Generated CSV exports and validation files
+ml/*features*.csv
+ml/*label*.csv
+ml/*predictions*.csv
+ml/*results*.csv
+ml/*queue*.csv
+ml/*validation*.csv
+ml/data/*.csv
+
+# Trained model artifacts (recreate by running training scripts)
+*.pkl
+*.joblib
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
