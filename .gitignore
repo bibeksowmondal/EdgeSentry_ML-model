@@ -56,7 +56,6 @@ ml/*validation*.csv
 ml/data/*.csv
 
 # Trained model artifacts (recreate by running training scripts)
-*.pkl
 *.joblib
 
 # Logs and temporary files
